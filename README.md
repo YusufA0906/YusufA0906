@@ -19,7 +19,7 @@ I build Godot tools, games, websites and Python automation. Based in Ontario, Ca
   -->
 </p>
 
-## About Me 🙋‍♂️
+## About Me 
 
 - 🎮 Building two games in **Godot**
 - 🛠️ Making add-ons that help test and polish Godot games
