@@ -10,10 +10,10 @@
 
 ## About Me 🙋‍♂️
 
-- Building software and websites, plus **Python** scripts that take over repetitive work
+- Building software and websites
 - Making two games in **Godot**, including a space game
 - Maker of [godot-dev-tools](https://github.com/YusufA0906/godot-dev-tools), twelve add-ons that started inside that space game
-- Based in Ontario, Canada
+- Based in Ontario, Canada 🇨🇦
 
 ## Tech Stack 🚀
 
