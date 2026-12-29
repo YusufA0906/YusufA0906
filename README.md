@@ -10,16 +10,16 @@
 
 ## About Me 🙋‍♂️
 
-- Building two games in **Godot**
-- Making add-ons that help test and polish Godot games
-- Automating repetitive work with **Python**
-- Building websites with **JavaScript, HTML and CSS**
+- Building software and websites, plus **Python** scripts that take over repetitive work
+- Making two games in **Godot**, including a space game
+- Maker of [godot-dev-tools](https://github.com/YusufA0906/godot-dev-tools), twelve add-ons that started inside that space game
 - Based in Ontario, Canada
 
 ## Tech Stack 🚀
 
 ![GDScript](https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
