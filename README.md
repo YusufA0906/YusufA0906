@@ -3,8 +3,10 @@
 
 I build Godot tools, games, websites and Python automation. Based in Ontario, Canada.
 
-[![Website](https://img.shields.io/badge/Website-yusufali.dev-222222?style=flat-square)](https://yusufali.dev)
-[![Email](https://img.shields.io/badge/Email-Contact_me-222222?style=flat-square)](mailto:yusuf_ali0906@hotmail.com)
+<p align="center">
+  <a href="https://yusufali.dev"><img src="https://img.shields.io/badge/Website-1F6FEB?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYzYgNiA2IDE0IDAgMjBNMTIgMmMtNiA2LTYgMTQgMCAyMCIvPjwvc3ZnPg%3D%3D" alt="Website"></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email_me-D1453B?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHJlY3QgeD0iMiIgeT0iNCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE2IiByeD0iMiIvPjxwYXRoIGQ9Ik0yIDZsMTAgOCAxMC04Ii8%2BPC9zdmc%2B" alt="Email me"></a>
+</p>
 
 ## Featured<h1 align="center">Hey, I'm Yusuf 👋</h1>
 
