@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Yusuf 👋</h1>
 
-<p align="center"><b>Game Developer | Godot Tools | Python Automation</b></p>
+<p align="center"><b>Software & Game Developer</b></p>
 
 <p align="center">
   <a href="https://yusufali.dev"><img src="https://img.shields.io/badge/Website-1F6FEB?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyME0xMiAyYzYgNiA2IDE0IDAgMjBNMTIgMmMtNiA2LTYgMTQgMCAyMCIvPjwvc3ZnPg%3D%3D" alt="Website"></a>
@@ -9,11 +9,11 @@
 
 ## About Me 🙋‍♂️
 
-- 🎮 Building two games in **Godot**
-- 🛠️ Making add-ons that help test and polish Godot games
-- 🐍 Automating repetitive work with **Python**
-- 🌐 Building websites with **JavaScript, HTML and CSS**
-- 📍 Based in Ontario, Canada
+-  Building two games in **Godot**
+-  Making add-ons that help test and polish Godot games
+-  Automating repetitive work with **Python**
+-  Building websites with **JavaScript, HTML and CSS**
+-  Based in Ontario, Canada
 
 ## Tech Stack 🚀
 
@@ -35,12 +35,12 @@
 
 Twelve add-ons for testing and polishing a game, including:
 
-- 🔍 Live inspector
-- 🎬 Cinematic sequencer
-- ⏱️ Frame budget
-- 🐞 Bug reports
-- 🔁 Input replay
-- 📷 Photo mode
+-  Live inspector
+-  Cinematic sequencer
+-  Frame budget
+-  Bug reports
+-  Input replay
+-  Photo mode
 
 ## GitHub Stats 📊
 
