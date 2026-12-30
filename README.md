@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36957314/README.md)
 <h1 align="center">Hey, I'm Yusuf 👋</h1>
 
 <p align="center"><b>Software & Game Developer</b></p>
@@ -13,6 +12,7 @@
 - Building software and websites
 - Making two games in **Godot**, including a space game
 - Maker of [godot-dev-tools](https://github.com/YusufA0906/godot-dev-tools), twelve add-ons that started inside that space game
+- Maker of [CraftKit](https://github.com/YusufA0906/CraftKit), a Windows app for running Minecraft servers
 - Based in Ontario, Canada 🇨🇦
 
 ## Tech Stack 🚀
@@ -30,9 +30,11 @@
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## Featured Project 📌
+## Featured Projects 📌
 
-**[godot-dev-tools](https://github.com/YusufA0906/godot-dev-tools)** | GDScript, Godot 4.8, MIT License
+### [godot-dev-tools](https://github.com/YusufA0906/godot-dev-tools)
+
+GDScript | Godot 4.8 | MIT License
 
 ![Last commit](https://img.shields.io/github/last-commit/YusufA0906/godot-dev-tools?style=for-the-badge&color=1F6FEB)
 [![Stars](https://img.shields.io/github/stars/YusufA0906/godot-dev-tools?style=for-the-badge&logo=github&label=Stars&color=1F6FEB)](https://github.com/YusufA0906/godot-dev-tools/stargazers)
@@ -67,6 +69,22 @@ Twelve add-ons for testing and polishing a game, including:
 | [Input Replay](https://github.com/YusufA0906/godot-dev-tools/blob/main/addons/input_replay/README.md) | Ctrl+F9 | Records input and plays it back tick by tick |
 
 </details>
+
+### [CraftKit](https://github.com/YusufA0906/CraftKit)
+
+Python | Windows | MIT License
+
+![Last commit](https://img.shields.io/github/last-commit/YusufA0906/CraftKit?style=for-the-badge&color=1F6FEB)
+
+Run and manage Minecraft: Java Edition servers from one window, without touching a config file:
+
+- Create Vanilla, Paper, Fabric, Forge and NeoForge servers
+- Install mods and plugins with their dependencies
+- Help friends connect from outside your home
+- Manage players, worlds and scheduled backups
+- Track server performance with live graphs
+
+[Website](https://yusufa0906.github.io/CraftKit/) | [Download](https://github.com/YusufA0906/CraftKit/releases/latest)
 
 <!-- Store badges. When a game has a page, add its link and move the line out of this comment.
 [![Steam](https://img.shields.io/badge/Wishlist_on_Steam-1B2838?style=for-the-badge&logo=steam&logoColor=white)](YOUR_STEAM_URL)
